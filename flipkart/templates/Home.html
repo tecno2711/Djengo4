@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart | Home</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; text-align: center; background: #f4f4f4; }
+        header { background: #2e7d32; color: white; padding: 2rem; }
+        .shop-container { display: flex; justify-content: center; gap: 20px; padding: 50px; flex-wrap: wrap; }
+        .card { 
+            background: white; padding: 20px; border-radius: 10px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 200px; 
+            transition: 0.3s; text-decoration: none; color: #333;
+        }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 8px 16px rgba(0,0,0,0.2); }
+        .card img { width: 100px; height: 100px; margin-bottom: 15px; }
+        .card h3 { margin: 10px 0; }
+        .btn { display: inline-block; background: #2e7d32; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to FreshMart</h1>
+    <p>Your one-stop shop for fresh groceries</p>
+</header>
+
+<div class="shop-container">
+    <a href="{% url 'cornflour' %}" class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/6122/6122477.png" alt="Cornflour">
+        <h3>Cornflour</h3>
+        <p>Premium Quality</p>
+        <span class="btn">View Product</span>
+    </a>
+
+    <a href="{% url 'carrot' %}" class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2224/2224115.png" alt="Carrot">
+        <h3>Fresh Carrots</h3>
+        <p>Organic Farm Pick</p>
+        <span class="btn">View Product</span>
+    </a>
+</div>
+
+</body>
+</html>

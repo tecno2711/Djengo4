@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Carrots | FreshMart</title>
+    <style>
+        :root { --primary: #ff7043; --dark: #333; --light: #fff8f5; --success: #2e7d32; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background-color: #fff; color: var(--dark); }
+        header { background: white; padding: 1rem 5%; box-shadow: 0 2px 5px rgba(0,0,0,0.1); display: flex; justify-content: space-between; align-items: center; }
+        .container { max-width: 1100px; margin: 2rem auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .product-image { background: var(--light); border-radius: 15px; display: flex; align-items: center; justify-content: center; min-height: 400px; border: 2px dashed #ffccbc; }
+        .price { font-size: 1.8rem; color: var(--success); font-weight: bold; margin: 1rem 0; }
+        .badge { background: #ff7043; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; }
+        .add-to-cart { background: var(--primary); color: white; border: none; padding: 15px 30px; font-size: 1.1rem; border-radius: 30px; cursor: pointer; }
+        @media (max-width: 768px) { .container { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo"><strong>FreshMart</strong></div>
+    <nav>Search | Cart (0) | Login</nav>
+</header>
+
+<main class="container">
+    <div class="product-image">
+        <img src="https://via.placeholder.com/300x300?text=Fresh+Carrots" alt="Organic Carrots">
+    </div>
+
+    <div class="product-details">
+        <span class="badge">FARM FRESH</span>
+        <h1>Organic Dutch Carrots</h1>
+        <p style="color: #888;">Category: Vegetables | 1kg Pack</p>
+        <div class="price">$2.99</div>
+        <p>Crispy, crunchy, and naturally sweet. These organic carrots are harvested daily and delivered straight from the farm to your door. Perfect for salads, juices, or snacking.</p>
+        <button class="add-to-cart">Add to Basket</button>
+    </div>
+</main>
+
+</body>
+</html>
